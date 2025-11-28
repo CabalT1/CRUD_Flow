@@ -1,0 +1,16 @@
+C:\Users\ALBERT\source\repos\CRUD_Flow\CRUD_Flow\bin\Debug\net8.0-windows\CRUD_Flow.exe
+C:\Users\ALBERT\source\repos\CRUD_Flow\CRUD_Flow\bin\Debug\net8.0-windows\CRUD_Flow.deps.json
+C:\Users\ALBERT\source\repos\CRUD_Flow\CRUD_Flow\bin\Debug\net8.0-windows\CRUD_Flow.runtimeconfig.json
+C:\Users\ALBERT\source\repos\CRUD_Flow\CRUD_Flow\bin\Debug\net8.0-windows\CRUD_Flow.dll
+C:\Users\ALBERT\source\repos\CRUD_Flow\CRUD_Flow\bin\Debug\net8.0-windows\CRUD_Flow.pdb
+C:\Users\ALBERT\source\repos\CRUD_Flow\CRUD_Flow\obj\Debug\net8.0-windows\CRUD_Flow.Form1.resources
+C:\Users\ALBERT\source\repos\CRUD_Flow\CRUD_Flow\obj\Debug\net8.0-windows\CRUD_Flow.csproj.GenerateResource.cache
+C:\Users\ALBERT\source\repos\CRUD_Flow\CRUD_Flow\obj\Debug\net8.0-windows\CRUD_Flow.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ALBERT\source\repos\CRUD_Flow\CRUD_Flow\obj\Debug\net8.0-windows\CRUD_Flow.AssemblyInfoInputs.cache
+C:\Users\ALBERT\source\repos\CRUD_Flow\CRUD_Flow\obj\Debug\net8.0-windows\CRUD_Flow.AssemblyInfo.cs
+C:\Users\ALBERT\source\repos\CRUD_Flow\CRUD_Flow\obj\Debug\net8.0-windows\CRUD_Flow.csproj.CoreCompileInputs.cache
+C:\Users\ALBERT\source\repos\CRUD_Flow\CRUD_Flow\obj\Debug\net8.0-windows\CRUD_Flow.dll
+C:\Users\ALBERT\source\repos\CRUD_Flow\CRUD_Flow\obj\Debug\net8.0-windows\refint\CRUD_Flow.dll
+C:\Users\ALBERT\source\repos\CRUD_Flow\CRUD_Flow\obj\Debug\net8.0-windows\CRUD_Flow.pdb
+C:\Users\ALBERT\source\repos\CRUD_Flow\CRUD_Flow\obj\Debug\net8.0-windows\CRUD_Flow.genruntimeconfig.cache
+C:\Users\ALBERT\source\repos\CRUD_Flow\CRUD_Flow\obj\Debug\net8.0-windows\ref\CRUD_Flow.dll
